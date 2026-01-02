@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Get Fit Gym</title>
+
+    <!-- Simple CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        section {
+            padding: 40px;
+            background-color: white;
+            margin: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        ul {
+            line-height: 2;
+        }
+
+        .plans {
+            display: flex;
+            gap: 20px;
+        }
+
+        .plan {
+            background-color: #eee;
+            padding: 20px;
+            border-radius: 10px;
+            width: 30%;
+            text-align: center;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #222;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #444;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #222;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Get Fit Gym</h1>
+        <p>Be Fit • Be Strong • Be Healthy</p>
+    </header>
+
+    <!-- Facilities Section -->
+    <section>
+        <h2>Our Facilities</h2>
+        <ul>
+            <li>Modern Gym Equipment</li>
+            <li>Cardio & Weight Training</li>
+            <li>Clean Changing Rooms</li>
+            <li>Certified Trainers</li>
+        </ul>
+    </section>
+
+    <!-- Services Section -->
+    <section>
+        <h2>Our Services</h2>
+        <ul>
+            <li>Personal Training</li>
+            <li>Yoga & Zumba Classes</li>
+            <li>Weight Loss Programs</li>
+            <li>Diet Consultation</li>
+        </ul>
+    </section>
+
+    <!-- Membership Plans -->
+    <section>
+        <h2>Membership Plans</h2>
+
+        <div class="plans">
+            <div class="plan">
+                <h3>Monthly</h3>
+                <p>₹1000 / month</p>
+                <button onclick="join()">Join Now</button>
+            </div>
+
+            <div class="plan">
+                <h3>Quarterly</h3>
+                <p>₹2700 / 3 months</p>
+                <button onclick="join()">Join Now</button>
+            </div>
+
+            <div class="plan">
+                <h3>Yearly</h3>
+                <p>₹9000 / year</p>
+                <button onclick="join()">Join Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Get Fit Gym | All Rights Reserved</p>
+    </footer>
+
+    <!-- Simple JavaScript -->
+    <script>
+        function join() {
+            alert("Thank you for choosing FitLife Gym!");
+        }
+    </script>
+
+</body>
+</html>
